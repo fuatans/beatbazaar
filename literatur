@@ -1,0 +1,52 @@
+BeatBazaar, kendi müziğini üreten küçük çaplı müzisyenlerin içeriklerini tanıtabileceği ve pazarlayabileceği bir site fikri. Projenin iki tarafı var. Biri müziği duyurmak, diğeri üretilen içerikten gelir elde etmek. Bu hafta bu iki konuyu incelemek için daha önce müzisyenlere uygulanmış bir anket seçildi.
+
+**Araştırma sorusu**  
+Türkiye'de kendi müzik içeriklerini üreten ve pazarlama işlerini kendisi yürüten yetişkin kişiler, dijital tanıtım ve pazarlamada hangi zorlukları yaşıyor ve BeatBazaar'dan hangi özellikleri bekliyor?
+
+## Kullanılacak hazır anket
+
+MIRA ve Princeton Üniversitesi Araştırma Merkezi, 2018 yılında ABD’de 1.227 müzisyen ve besteciyle çevrimiçi anket yaptı. Üniversite, soru formunu, araştırma raporunu ve cevapların bulunduğu Stata veri dosyasını aynı sayfada paylaşıyor. Bu anket seçildi çünkü katılımcılara hem kendi müziklerini nasıl tanıttıkları hem de hangi işlerden para kazandıkları sorulmuş. BeatBazaar çalışmasında ekip bu hazır cevapları inceleyecek. [Anketin ve verinin yayımlandığı sayfa](https://psrc.princeton.edu/news/mira-survey-musicians-april-june-2018)
+
+| Kullanılacak soru | Ankette ne sorulmuş? | Projede neye bakılacak? |
+|---|---|---|
+| M2a, tanıtım | Katılımcılar çeşitli platformların müziklerini veya kendilerini tanıtmadaki önemini 1–5 arasında puanlamış. | Facebook, Instagram ve YouTube için kaç kişinin 4 veya 5 verdiğine ve bu kişilerin yüzdesine bakılacak. |
+| M3, gelir | Katılımcılara 2017 yılında hangi müzik işlerinden gelir elde ettikleri sorulmuş. Her gelir kaynağı için ayrı cevap verilmiş. | Ses veya video kaydı, prodüksiyon ve dijital yayın telifi için “Evet” diyenlerin oranları karşılaştırılacak. |
+
+Soru numaraları ve cevap seçenekleri formun 18–20. sayfalarında yer alıyor. Örneğin bir kişi YouTube’u tanıtım için önemli bulabilir. Bu cevap, kişinin oradan para kazanıp kazanmadığını tek başına söylemez. Bu yüzden tanıtım ve gelir iki ayrı tabloda gösterilecek. [Anket soruları](https://psrc.princeton.edu/document/119)
+
+## Benzer çalışmalar
+
+| Çalışma | Veri ve yöntem | Çalışmadan çıkan sonuç | BeatBazaar ile ilgisi ve sınırı |
+|---|---|---|---|
+| Arıcı ve Akmanlı (2017) | 38 müzisyene 24 soru sorulmuş. Cevaplar sayı ve yüzdeyle karşılaştırılmış. | Instagram’ın eser tanıtımına faydasıyla ilgili soruya 38 kişiden 19’u “Evet” demiş. | Bir platform hakkındaki görüşün yüzdeyle nasıl gösterilebileceğine örnek. MIRA farklı bir soru ve puanlama kullandığı için iki oranı doğrudan karşılaştırmak doğru olmaz. |
+| Sezgin ve arkadaşları (2024) | Türkiye’de bağımsız sanatçılarla 2021–2022’de görüşmeler yapılmış. Araştırmacılar sanatçıların deneyimlerini incelemiş. | Sanatçılar, müziklerini duyurmak için dijital becerilerini geliştirmeye ve tanıtım işlerini yürütmeye çalışıyor. | Türkiye’deki müzisyenlerin deneyimlerini anlamaya yardımcı oluyor. Görüşmelerden platform başına kullanım yüzdesi çıkarılamıyor. |
+| Ng ve Gamble (2026) | Hip-hop üreticileriyle yapılan 15 görüşme ve çevrimiçi gözlemler incelenmiş. | Üreticiler beat hazırlamanın yanında işlerini tanıtmak için de zaman harcıyor. | BeatBazaar’ın hedeflediği üretici grubuna yakın bir örnek. Çalışma hip-hop üreticilerinin deneyimleriyle sınırlı. |
+
+Baym (2012), müzisyenlerin sosyal medya üzerinden dinleyicileriyle kurdukları iletişimi ele alıyor. Haynes ve Marshall (2018) ise bağımsız müzisyenlerin sosyal medyadan gördüğü faydaları ve yaşadığı güçlükleri inceliyor. Bu iki ek kaynak için makale özetlerinden yararlanıldı.
+
+## Veriler nasıl incelenecek?
+
+İlk olarak M2a’da üç platforma da geçerli puan veren katılımcılar seçilecek. Böylece üç platform için de aynı kişiler karşılaştırılacak. Her platformda 4 veya 5 verenlerin sayısı bu grubun büyüklüğüne bölünecek. İlk beklenti, bu oranın üç platformun en az birinde farklı çıkması (H1). Karşılaştırma için H0, üç oranın eşit olması.
+
+Gelir sorusunda her kalem için geçerli “Evet” ve “Hayır” cevapları sayılacak. Boş cevaplar ayrı tutulacak. Bir müzisyen birden fazla kaynaktan gelir elde edebildiği için bu yüzdeler toplanmayacak.
+
+Örnek olarak, MIRA’nın kendi raporundaki Tablo 1’e göre ses veya video kayıtlarından gelir bildirenlerin oranı %35,6, dijital yayın telifinden gelir bildirenlerin oranı %28,1 ve prodüksiyondan gelir bildirenlerin oranı %14,7. Bunlar raporda yayımlanan oranlar. Tablo, belirli koşulları sağlayan ve müzikten gelir elde eden en fazla 787 kişiyi kapsıyor. [MIRA araştırma raporu, Tablo 1 ve altındaki açıklama](https://psrc.princeton.edu/document/122)
+
+BeatBazaar için bu veriler, müzisyenlerin içeriklerini duyurma ve içerikten para kazanma yolları hakkında fikir verebilir. Sonuçlar 2018’de ABD’de ankete katılan grupla sınırlı. Ankette BeatBazaar’ı kullanma isteği veya Türkiye’deki kullanıcıların hangi site özelliğini tercih ettiği ölçülmemiş.
+
+**Sonraki adım**  
+Princeton sayfasındaki “Download MIRA Survey of Musicians STATA Dataset” bağlantısından dosya indirilecek. Colab’da M2a ve M3 alanları soru formuyla eşleştirilecek. Sonra tanıtım ve gelir tabloları hazırlanacak. Bu aşamada soru formu ve yayımlanmış sonuçlar kontrol edildi. Ham dosyanın içeriği bu sürüm hazırlanırken açılamadı. Kaynak sayfasında dosya için ayrı bir yeniden dağıtım lisansı bulunamadı. [Veri dosyasının resmî indirme bağlantısı](https://psrc.princeton.edu/document/121)
+
+## Arama notu
+
+14 Kasım 2026’da Kaggle’a yönelik web aramasında `site:kaggle.com/datasets independent musicians music marketing musicians survey artists promotion platform social media survey dataset` ifadesi kullanıldı. Bulunan sonuçlarda BeatBazaar’a uygun, soru formu ve cevap verisi birlikte doğrulanabilen bir Kaggle kaydı bulunamadı. `MIRA musician survey data raw data download Princeton musicians 2018 CSV musicians survey public ICPSR sell recordings music downloads direct income online` araması Princeton’ın özgün kaydına ulaştırdı. Literatürdeki yayınlar müzisyenlerin tanıtım ve platform deneyimlerini anlat  tıkları için seçildi.
+
+## Kaynakça
+
+1. Arıcı, İ. ve Akmanlı, A. (2017). Bağımsız müzisyenlerin çalışmalarını toplumla paylaşmada önde gelen interaktif ortamlar üzerine bir araştırma. *Uluslararası Türkçe Edebiyat Kültür Eğitim (TEKE) Dergisi, 6*(3), 1896–1914. [DergiPark](https://dergipark.org.tr/tr/pub/teke/article/344482)
+2. Sezgin, S., Binark, M., Demir, E. M. ve Özsu, G. (2024). Platform ekonomisinde müzik endüstrisi ve Türkiye’de bağımsız sanatçıların konumsallıkları. *Ankara Üniversitesi İlef Dergisi, 11*(2), 88–121. [Makale](https://dergipark.org.tr/tr/download/article-file/3550570)
+3. Ng, J. ve Gamble, S. (2026). Hip-hop music producers’ labour in the digital music economy: Self-promotion, social media and platform gatekeeping. *New Media & Society, 28*(2), 530–548. [Makale](https://journals.sagepub.com/doi/10.1177/14614448241295304)
+4. Baym, N. K. (2012). Fans or friends?: Seeing social media audiences as musicians do. *Participations, 9*(2), 286–316. [Makale](https://www.participations.org/09-02-18-baym.pdf)
+5. Haynes, J. ve Marshall, L. (2018). Beats and tweets: Social media in the careers of independent musicians. *New Media & Society, 20*(5), 1973–1993. [Üniversite kaydı](https://research-information.bris.ac.uk/en/publications/beats-and-tweets-social-media-in-the-careers-of-independent-music/)
+6. Princeton University Survey Research Center. (2019). *MIRA Survey of Musicians April–June 2018*. 2018 anketinin soru formu, veri dosyası ve raporu. [Araştırma sayfası](https://psrc.princeton.edu/news/mira-survey-musicians-april-june-2018)
+7. Krueger, A. B. ve Zhen, Y. (2018). *Inaugural Music Industry Research Association (MIRA) Survey of Musicians*. [Araştırma raporu](https://psrc.princeton.edu/document/122)
