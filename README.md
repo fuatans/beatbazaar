@@ -1,14 +1,12 @@
 # BeatBazaar
 
-Kendi ürettiği içerikleri tanıtmak ve pazarlamak isteyen küçük çaplı müzisyenler için bir pazar projesi.
+BeatBazaar, kendi ürettiği parçaları tanıtmak ve pazarlamak isteyen küçük çaplı müzisyenler için bir müzik pazarı projesi. Fikir, bir müzisyenin parçasını ilan olarak ekleyebilmesi ve o parçayla ilgilenen kişilerin müzisyene ulaşabilmesi.
 
-Bu dosyada 2. hafta için hazırlanan araştırma planı var. Henüz anket yapılmadı.
+## Konu, amaç ve kapsam
 
-## 1. Konu ve problem
+Bir beatmaker parçasını bitirdikten sonra onu nerede paylaşacağına ve ilgilenebilecek kişilere nasıl duyuracağına da karar veriyor. BeatBazaar bu noktadan yola çıkıyor. Amaç, Türkiye’de üretim ve tanıtım işlerini kendisi yürüten yetişkin müzisyenlerin yaşadığı güçlükleri incelemek ve buna göre bir site taslağı hazırlamak. Projede “küçük çaplı” ifadesi için bir gelir veya takipçi sınırı belirlenmedi. BeatStars ve Bandcamp, incelenen mevcut platform örnekleri. [BeatStars](https://www.beatstars.com/) · [Bandcamp](https://bandcamp.com/about)
 
-BeatBazaar'ın araştırma konusu, kendi müziğini üreten kişilerin çalışmalarını tanıtırken ve alıcıya ulaşırken yaşadığı zorluklar. Çalışma özellikle Türkiye'deki producer, beatmaker ve aranjörlere odaklanıyor. BeatStars ve Bandcamp gibi platformlar zaten var. Araştırmada, bu kişilerin kullandıkları platformlarda hangi zorluklarla karşılaştığı ve BeatBazaar gibi bir siteden ne beklediği ele alınacak.
-
-## 2. Araştırma sorusu
+## Araştırma sorusu
 
 Türkiye'de kendi müzik içeriklerini üreten ve pazarlama işlerini kendisi yürüten yetişkin kişiler, dijital tanıtım ve pazarlamada hangi zorlukları yaşıyor ve BeatBazaar'dan hangi özellikleri bekliyor?
 
@@ -18,65 +16,46 @@ Türkiye'de kendi müzik içeriklerini üreten ve pazarlama işlerini kendisi y�
 2. Bir müzik pazarında hangi özelliklerin bulunmasını istiyorlar?
 3. Alıcıya ulaşmakta zorlanan kişiler böyle bir platformu denemeye daha mı istekli?
 
-### Alt sorular
+### İlk plandaki alt sorular
 
 1. Katılımcılar içeriklerini tanıtmak ve pazarlamak için hangi platformları kullanıyor?
 2. Son üç ayda içeriklerini duyururken, alıcı bulurken ve alıcıyla iletişim kurarken ne kadar zorlandılar?
 3. Bir müzik pazarında hangi özellikleri daha önemli buluyorlar?
 4. Alıcıya ulaşma zorluğu ile platformu deneme isteği arasında bir ilişki var mı?
 
-## 3. Amaç ve önem
+İlk hipotez (H1), alıcıya ulaşmakta daha fazla zorlanan kişilerin BeatBazaar’ı denemeye daha istekli olacağıydı. Sıfır hipotezi (H0), bu iki durum arasında ilişki olmadığıydı. MIRA’da bu iki soru birlikte sorulmadığı için bu ilişkiyi test edecek veri bulunmuyor. Türkiye’de hangi özelliklerin istendiği de açık bir araştırma sorusu olarak kalıyor.
 
-Amaç, müzik üreticilerinin kullandığı platformları ve yaşadığı sorunları öğrenmek. Gelen cevaplara göre BeatBazaar'da hangi özelliklere öncelik verileceğine karar verilmesi planlanıyor.
+## 3. hafta – Literatür ve veri seçimi
 
-Bu araştırma, site tasarlanırken kullanıcıların ne istediğini anlamaya yardımcı olabilir. Sonuçların bütün müzisyenler için geçerli olduğu veya sitenin satışları artıracağı söylenemez.
-
-## 4. Kapsam ve temel kavramlar
-
-- Küçük çaplı müzisyen: Bu projede üretim ve tanıtım işlerini kendisi yapan bağımsız müzik üreticisi. Belirli bir gelir veya takipçi sayısı şartı yok.
-- Producer, beatmaker ve aranjör: Katılımcının yaptığı müzik üretim işi. Bir kişi birden fazla rol seçebilir.
-- Pazarlama: İçeriği tanıtma, alıcıya ulaşma ve iletişim kurma işleri.
-- Türkiye odaklı çalışma: Türkiye'de yaşayan kişilere ulaşılması ve Türkçe bir site hazırlanması planlanıyor.
-
-Sitenin ilk taslağında ilan ekleme, arama, içerik detayını görme, varsa sesi dinleme ve ilgi talebi oluşturma olacak. Bu aşamada gerçek ödeme ve lisans sözleşmesi işlemleri yok.
-
-## 5. Araştırma nasıl yapılacak?
-
-Kısa ve gönüllü bir anket hazırlanması planlanıyor. Ankete Türkiye'de yaşayan, 18 yaşını doldurmuş, son üç ayda kendi müzik içeriğini üretmiş ve tanıtım işlerini kendisi yapan kişiler katılabilecek.
-
-Ulaşılabilen ve katılım koşullarını sağlayan kişilerden cevap alınacak. Bu seçim şekli kolayda örnekleme olarak geçiyor. İlk planda 30 kişiye ulaşmak ve anketi 14 gün açık tutmak var. Bu sayı ve süre henüz kesinleşmedi. Şu anda toplanmış cevap yok.
-
-Cevaplar sayı ve yüzde olarak özetlenecek. 1–5 arası cevaplarda dağılıma ve ortanca değere bakılacak. Yeterli cevap ve farklı puanlar olursa, alıcıya ulaşma zorluğu ile deneme isteği arasındaki ilişkinin Spearman korelasyonuyla incelenmesi düşünülüyor. Bir ilişki çıkması, birinin diğerine neden olduğunu göstermeyecek.
-
-Anketten önce hocanın izin ve katılım koşullarının öğrenilmesi gerekiyor. Katılım gönüllü olacak. İsim, telefon, e-posta veya hesap bilgisi istenmeyecek. Sonuçlar toplu olarak paylaşılacak.
-
-## 6. Değişkenler ve nasıl ölçülecekleri
-
-Aşağıdaki üç zorluk sorusunda son üç aylık deneyimler sorulacak. Puanlar 1 = Hiç katılmıyorum, 5 = Tamamen katılıyorum şeklinde olacak.
-
-| Değişken | Sorulacak bilgi | Cevap biçimi / birim |
+| Çalışma | Neyi incelemiş? | BeatBazaar için ne anlatıyor? |
 |---|---|---|
-| Üretim rolü | Producer, beatmaker veya aranjör olarak hangi işleri yaptığı | Birden fazla seçim yapılabilen kategori |
-| Kullanılan platform | Son üç ayda tanıtım ve pazarlama için kullandığı platformlar | Çoklu seçim; platform başına kişi sayısı ve yüzde |
-| Görünürlük zorluğu | İçeriğini hedef kitlesine duyurmakta zorlanıp zorlanmadığı | 1–5 puan; bu deneyim yoksa uygulanamaz |
-| Alıcıya ulaşma zorluğu (X) | İçeriğiyle ilgilenebilecek alıcılara ulaşmakta zorlanıp zorlanmadığı | 1–5 puan; bu deneyim yoksa uygulanamaz |
-| İletişim zorluğu | İlgilenen alıcılarla iletişim kurmakta zorlanıp zorlanmadığı | 1–5 puan; hiç iletişim kurulmadıysa uygulanamaz |
-| İstenen özellikler | İlan ekleme, arama/filtreleme, ses önizlemesi, üretici profili, iletişim talebi veya başka bir özellik | En fazla üç seçim; seçim sayısı ve yüzde |
-| Deneme isteği (Y) | BeatBazaar fikri kısaca anlatıldıktan sonra böyle bir platformu denemeyi düşünüp düşünmediği | Aynı 1–5 puan; karar veremiyorum ayrı seçenek |
+| [Arıcı ve Akmanlı, 2017](https://dergipark.org.tr/tr/pub/teke/article/344482) | 38 müzisyene eserlerini paylaştıkları platformlar hakkında sorular sormuşlar. | Cevapların kişi sayısı ve yüzdeyle karşılaştırılması, Colab analizine örnek oldu. |
+| [Sezgin ve arkadaşları, 2024](https://dergipark.org.tr/tr/download/article-file/3550570) | Türkiye’de bağımsız müzisyenlerle dijital platformlardaki deneyimleri üzerine görüşmüşler. | Müzisyenlerin dinleyiciye ulaşmak için tanıtıma ve dijital becerilerine zaman ayırdıklarını anlatıyor. |
+| [Ng ve Gamble, 2026](https://doi.org/10.1177/14614448241295304) | Hip-hop üreticilerinin beat hazırlamanın yanında sosyal medyada tanıtımı nasıl yürüttüğünü incelemişler. | Parçayı üretmek ve onu dinleyiciye duyurmak için harcanan emeği ayrı ayrı ele alıyor. |
 
-Sorular bu proje için taslak olarak hazırlandı. Anketten önce anlaşılır olup olmadıkları küçük bir denemeyle kontrol edilmeli. Soruların geçerliği ve güvenirliği henüz test edilmedi. Boş ve uygulanamaz cevaplar sıfır puan sayılmayacak. Bir kişinin siteyi denemek istemesi, gerçekten kullanacağı anlamına gelmiyor.
+Araştırmada hazır anket cevapları incelendi. Bu yönteme ikincil veri analizi deniyor. 2018’de ABD’de 1.227 müzisyen ve bestecinin katıldığı MIRA anketi, katılımcılara müziklerini tanıtırken hangi platformları önemli bulduklarını soruyor. Bu soru BeatBazaar’ın tanıtım konusuyla ilgili. Puanlar yorumlanırken katılımcıların o dönemdeki görüşlerini yansıttığı varsayıldı. [MIRA veri kaynağı](https://psrc.princeton.edu/news/mira-survey-musicians-april-june-2018) · [Anket formu, s. 18–20](https://psrc.princeton.edu/document/119)
 
-## 7. Hipotezler
+## Google Colab analizi
 
-İlk üç alt soru mevcut durumu öğrenmeye yönelik. Dördüncü soru için şu hipotezler düşünülüyor:
+MIRA’nın **M2a** sorusu Google Colab’da Python ve pandas ile incelendi. Veri dosyasında 1.227 kayıt vardı. Facebook, Instagram ve YouTube’un üçüne de 1–5 arasında puan veren **1.212 kişi** karşılaştırmaya alındı. Aşağıdaki yüzdelerin her biri bu 1.212 kişi üzerinden hesaplandı. **4** “çok önemli”, **5** “son derece önemli” anlamına geliyor.
 
-- H1: Alıcıya ulaşmakta daha fazla zorlanan kişiler, böyle bir platformu denemeye daha isteklidir.
-- H0: Alıcıya ulaşma zorluğu ile platformu deneme isteği arasında ilişki yoktur.
+| Platform | 4 veya 5 veren kişi sayısı | 1.212 kişi içindeki oranı |
+|---|---:|---:|
+| Facebook | 433 | %35,7 |
+| Instagram | 268 | %22,1 |
+| YouTube | 428 | %35,3 |
 
-Bunlar henüz sonuç değil. İstatistiksel test yapılacaksa karar kuralları veri toplanmadan önce belirlenmeli.
+Facebook ve YouTube’un oranları birbirine yakın çıktı. Instagram’ın oranı ikisinden de düşüktü. Katılımcılar üç platforma toplam **1.129 kez** yüksek puan verdi. Kişi başına yüksek puan verilen platform sayısı **0 ile 3** arasında değişti ve ortalama **0,93** oldu. Çizgi grafiğindeki en büyük grubu, üç platformun hiçbirine yüksek puan vermeyen **598 kişi** oluşturuyor.
 
-## 8. Çalışmayı yürüten kişi ve görevler
+Sütun grafiği platform başına **yüzdeyi**, çizgi grafiği ise sıfır, bir, iki veya üç platforma yüksek puan veren **kişi sayısını** gösteriyor. Bu verilerle Türkiye’de kaç müzisyenin BeatBazaar kullanacağını söylemek mümkün değil.
 
-Proje, Fuat Tokur (fuatans) ve Mert Can Yılmaz (mert0724) tarafından yürütülüyor.
+- [Analiz not defteri](notebooks/BeatBazaar_Hafta6_MIRA.ipynb)
+- [Platformların tanıtımdaki önemi – sütun grafiği](outputs/platform_onem_yuzdeleri.png)
+- [Kişi başına yüksek puan verilen platform sayısı – çizgi grafiği](outputs/yuksek_puan_dagilimi.png)
 
-Araştırma, kaynak inceleme, anket hazırlığı, veri analizi, tasarım, test ve raporlama görevlerinin tamamı iki ekip üyesi tarafından birlikte yönetiliyor.
+Analizi tekrarlamak için not defteri Google Colab’da açılıp hücreler sırayla çalıştırılabilir. İlk hücre veriyi doğrudan Princeton’dan okuyor. Araştırma planındaki diğer konu, **M3** sorusunda kayıt, prodüksiyon ve dijital yayın telifinden gelir bildirenlerin oranları. Bu karşılaştırma sonraki çalışma için planlandı.
+
+## Ekip
+
+**Fuat Tokur (fuatans)** ve **Mert Can Yılmaz (mert0724)** araştırma, kaynak inceleme, görev planlama, veri analizi, tasarım, test ve raporlama işlerini birlikte yönetiyor.
+
