@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BeatBazaar</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --panel: #171a21;
+      --border: #262b36;
+      --text: #eef1f6;
+      --muted: #98a2b3;
+      --accent: #f97316;
+      --ok: #22c55e;
+      --err: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #12151b;
+    }
+    header h1 { margin: 0; font-size: 20px; letter-spacing: -0.02em; }
+    header span { color: var(--muted); font-size: 13px; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 20px 24px 48px; }
+    .msg { padding: 10px 14px; border-radius: 8px; margin-bottom: 16px; font-size: 14px; }
+    .msg.ok { background: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94, 0.35); color: #86efac; }
+    .msg.err { background: rgba(239, 68, 68, 0.12); border: 1px solid rgba(239, 68, 68, 0.35); color: #fca5a5; }
+    .filters {
+      display: grid;
+      grid-template-columns: 2fr 1fr 115px 115px 1fr auto;
+      gap: 10px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 14px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    input, select, textarea, button {
+      font: inherit;
+      color: var(--text);
+      background: #0d1016;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      width: 100%;
+    }
+    button {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #111;
+      font-weight: 600;
+      cursor: pointer;
+      width: auto;
+      padding: 8px 16px;
+    }
+    button.secondary { background: #232834; border-color: var(--border); color: var(--text); }
+    .grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 20px; align-items: start; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .card h2 { margin: 0 0 12px; font-size: 16px; }
+    .track {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 10px;
+      text-decoration: none;
+      color: inherit;
+      background: #13161d;
+    }
+    .track.active { border-color: var(--accent); }
+    .track-title { font-weight: 600; font-size: 15px; }
+    .meta { color: var(--muted); font-size: 13px; margin-top: 2px; }
+    .price { font-weight: 700; color: var(--accent); white-space: nowrap; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      margin-right: 6px;
+    }
+    .badge.new { border-color: var(--accent); color: #fdba74; }
+    .badge.seen { border-color: var(--ok); color: #86efac; }
+    .form-row { margin-bottom: 10px; }
+    label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    audio { width: 100%; margin: 10px 0 14px; }
+    .req-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
+      background: #13161d;
+    }
+    @media (max-width: 820px) {
+      .filters, .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BeatBazaar</h1>
+    <span>Yerel müzik pazarı prototipi</span>
+  </header>
+
+  <main class="container">
+    {% if bilgi %}<div class="msg ok">{{ bilgi }}</div>{% endif %}
+    {% if hata %}<div class="msg err">{{ hata }}</div>{% endif %}
+
+    <form class="filters" method="get" action="/">
+      <input type="text" name="q" value="{{ sorgu }}" placeholder="Parça, tür veya üretici ara...">
+      <select name="tur">
+        <option value="">Tüm türler</option>
+        {% for t in turler %}
+          <option value="{{ t }}" {% if t == tur %}selected{% endif %}>{{ t }}</option>
+        {% endfor %}
+      </select>
+      <input type="number" name="min_bpm" value="{{ min_bpm }}" placeholder="Min BPM">
+      <input type="number" name="max_bpm" value="{{ max_bpm }}" placeholder="Max BPM">
+      <select name="siralama">
+        <option value="yeni" {% if siralama == 'yeni' %}selected{% endif %}>En yeni</option>
+        <option value="fiyat_artan" {% if siralama == 'fiyat_artan' %}selected{% endif %}>Fiyat (artan)</option>
+        <option value="fiyat_azalan" {% if siralama == 'fiyat_azalan' %}selected{% endif %}>Fiyat (azalan)</option>
+        <option value="bpm_artan" {% if siralama == 'bpm_artan' %}selected{% endif %}>BPM (artan)</option>
+      </select>
+      <button type="submit">Filtrele</button>
+    </form>
+
+    <div class="grid">
+      <section>
+        <div class="card">
+          <h2>İlanlar ({{ ilanlar|length }})</h2>
+          {% if ilanlar %}
+            {% for i in ilanlar %}
+              <a class="track {% if secili_ilan and secili_ilan.ilan_id == i.ilan_id %}active{% endif %}"
+                 href="/?ilan={{ i.ilan_id }}&uretici={{ secili_uretici_id }}">
+                <div>
+                  <div class="track-title">{{ i.baslik }}</div>
+                  <div class="meta">
+                    {{ ureticiler[i.uretici_id].gorunen_ad }} · {{ i.tur }} · {{ i.bpm }} BPM
+                    {% if i.onizleme_var_mi() %}· Ses önizleme{% endif %}
+                  </div>
+                </div>
+                <div class="price">{{ i.gosterim_fiyati }} TL</div>
+              </a>
+            {% endfor %}
+          {% else %}
+            <p class="meta">Filtreye uyan ilan bulunamadı.</p>
+          {% endif %}
+        </div>
+
+        <div class="card">
+          <h2>Yeni İlan Ekle</h2>
+          <form method="post" action="/ilan-ekle">
+            <div class="two-col">
+              <div class="form-row">
+                <label>Üretici</label>
+                <select name="uretici_id">
+                  {% for uid, u in ureticiler.items() %}
+                    <option value="{{ uid }}">{{ u.gorunen_ad }}</option>
+                  {% endfor %}
+                </select>
+              </div>
+              <div class="form-row">
+                <label>Başlık</label>
+                <input type="text" name="baslik" required placeholder="Örn: Gece Yarısı Beat">
+              </div>
+            </div>
+            <div class="two-col">
+              <div class="form-row">
+                <label>Tür</label>
+                <input type="text" name="tur" required placeholder="Lo-Fi, Trap, Hip-Hop">
+              </div>
+              <div class="form-row">
+                <label>BPM (40-300)</label>
+                <input type="number" name="bpm" min="40" max="300" required value="120">
+              </div>
+            </div>
+            <div class="two-col">
+              <div class="form-row">
+                <label>Gösterim Fiyatı (TL)</label>
+                <input type="number" step="0.01" min="0" name="gosterim_fiyati" required value="500">
+              </div>
+              <div class="form-row">
+                <label>Ses Önizleme URL (isteğe bağlı)</label>
+                <input type="text" name="onizleme_url" placeholder="/static/lofi_demo.wav">
+              </div>
+            </div>
+            <button type="submit">İlanı Yayınla</button>
+          </form>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h2>İlan Detayı</h2>
+          {% if secili_ilan %}
+            <div class="track-title">{{ secili_ilan.baslik }}</div>
+            <p class="meta">
+              {{ ureticiler[secili_ilan.uretici_id].gorunen_ad }} · {{ secili_ilan.tur }} ·
+              {{ secili_ilan.bpm }} BPM · {{ secili_ilan.gosterim_fiyati }} TL
+            </p>
+            {% if secili_ilan.onizleme_var_mi() %}
+              <audio controls preload="none" src="{{ secili_ilan.onizleme_url }}"></audio>
+            {% else %}
+              <p class="meta">Bu ilan için ses önizlemesi eklenmemiş.</p>
+            {% endif %}
+
+            <form method="post" action="/ilan/{{ secili_ilan.ilan_id }}/talep">
+              <div class="form-row">
+                <label>İlgi Talebi Mesajı (1-500 karakter)</label>
+                <textarea name="mesaj" rows="3" maxlength="500" required
+                          placeholder="Parçayla ilgileniyorum, iletişim paylaşabilir misiniz?"></textarea>
+              </div>
+              <button type="submit">İlgi Talebi Gönder</button>
+            </form>
+          {% else %}
+            <p class="meta">Detay görmek için bir ilan seçin.</p>
+          {% endif %}
+        </div>
+
+        <div class="card">
+          <h2>Üretici Gelen Talepleri</h2>
+          <form method="get" action="/" class="form-row">
+            <select name="uretici" onchange="this.form.submit()">
+              {% for uid, u in ureticiler.items() %}
+                <option value="{{ uid }}" {% if uid == secili_uretici_id %}selected{% endif %}>
+                  {{ u.gorunen_ad }}
+                </option>
+              {% endfor %}
+            </select>
+          </form>
+
+          {% if talepler %}
+            {% for t in talepler %}
+              <div class="req-item">
+                <div>
+                  <span class="badge {% if t.durum == 'yeni' %}new{% else %}seen{% endif %}">
+                    {{ t.durum }}
+                  </span>
+                  <strong>{{ t.ilan_id }}</strong>
+                </div>
+                <p style="margin: 6px 0 8px;">{{ t.mesaj }}</p>
+                {% if t.durum == 'yeni' %}
+                  <form method="post" action="/talep/{{ t.talep_id }}/goruntule">
+                    <input type="hidden" name="uretici_id" value="{{ secili_uretici_id }}">
+                    <button class="secondary" type="submit">Görüntülendi İşaretle</button>
+                  </form>
+                {% endif %}
+              </div>
+            {% endfor %}
+          {% else %}
+            <p class="meta">Bu üretici için henüz talep yok.</p>
+          {% endif %}
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
